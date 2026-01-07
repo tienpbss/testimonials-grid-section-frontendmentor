@@ -1,0 +1,118 @@
+// ### Primary
+
+$purple-50: hsl(260, 100%, 95%);
+$purple-300: hsl(264, 82%, 80%);
+$purple-500: hsl(263, 55%, 52%);
+
+// ### Neutral
+
+$white: hsl(0, 0%, 100%);
+$grey-100: hsl(214, 17%, 92%);
+$grey-200: hsl(0, 0%, 81%);
+$grey-400: hsl(224, 10%, 45%);
+$grey-500: hsl(217, 19%, 35%);
+$dark-blue: hsl(219, 29%, 14%);
+$black: hsl(0, 0%, 7%);
+
+$large-screen: 992px;
+
+
+@mixin respond-tablet() {
+    @media (min-width: $large-screen ) {
+        @content;
+    }
+}
+
+
+@mixin card-base($bg-color, $text-color, $avatar-border-color, $grid-area) {
+    background-color: $bg-color;
+    color: $text-color;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+    @include respond-tablet() {
+        margin: 0;
+        grid-area: $grid-area;
+    }
+
+    .user-info {
+        display: grid;
+        grid-template-columns: 2.5rem 1fr;
+        column-gap: 1.2rem;
+        grid-template-areas:
+            "image name"
+            "image verify"
+            "lead-text lead-text"
+            "quote quote";
+
+        .avatar {
+            border-radius: 50%;
+            border: 2px solid $avatar-border-color;
+            width: 100%;
+            height: auto;
+            grid-area: image;
+        }
+
+        .name {
+            grid-area: name;
+            margin: 0;
+            padding: 0;
+            align-self: center;
+        }
+
+        .verify {
+            grid-area: verify;
+            margin: 0;
+            padding: 0;
+            align-self: center;
+        }
+    }
+}
+
+
+body {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    background-color: $grey-200;
+    @include respond-tablet() {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.container {
+    margin: 5rem 2rem;
+    @include respond-tablet() {
+        display: grid;
+        max-width: 1094px;
+        gap: 1rem;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas: 
+        "area1 area1 area2 area5"
+        "area3 area4 area4 area5"
+        ;
+    }
+}
+
+
+.card-daniel {
+    @include card-base($purple-500, $grey-100, $purple-300, area1);
+}
+
+.card-jonathan {
+    @include card-base($grey-500, $grey-100, $grey-400, area2);
+}
+
+.card-jeanette {
+    @include card-base($white, $grey-500, $white, area3);
+}
+
+.card-patrick {
+    @include card-base($dark-blue, $grey-100, $purple-500, area4);
+}
+
+.card-kira {
+    @include card-base($white, $grey-500, $white, area5);
+}

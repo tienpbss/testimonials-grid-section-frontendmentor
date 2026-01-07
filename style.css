@@ -1,0 +1,226 @@
+body {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  background-color: hsl(0, 0%, 81%);
+}
+@media (min-width: 992px) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.container {
+  margin: 5rem 2rem;
+}
+@media (min-width: 992px) {
+  .container {
+    display: grid;
+    max-width: 1094px;
+    gap: 1rem;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: "area1 area1 area2 area5" "area3 area4 area4 area5";
+  }
+}
+
+.card-daniel {
+  background-color: hsl(263, 55%, 52%);
+  color: hsl(214, 17%, 92%);
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+}
+@media (min-width: 992px) {
+  .card-daniel {
+    margin: 0;
+    grid-area: area1;
+  }
+}
+.card-daniel .user-info {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  -moz-column-gap: 1.2rem;
+       column-gap: 1.2rem;
+  grid-template-areas: "image name" "image verify" "lead-text lead-text" "quote quote";
+}
+.card-daniel .user-info .avatar {
+  border-radius: 50%;
+  border: 2px solid hsl(264, 82%, 80%);
+  width: 100%;
+  height: auto;
+  grid-area: image;
+}
+.card-daniel .user-info .name {
+  grid-area: name;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+.card-daniel .user-info .verify {
+  grid-area: verify;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+
+.card-jonathan {
+  background-color: hsl(217, 19%, 35%);
+  color: hsl(214, 17%, 92%);
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+}
+@media (min-width: 992px) {
+  .card-jonathan {
+    margin: 0;
+    grid-area: area2;
+  }
+}
+.card-jonathan .user-info {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  -moz-column-gap: 1.2rem;
+       column-gap: 1.2rem;
+  grid-template-areas: "image name" "image verify" "lead-text lead-text" "quote quote";
+}
+.card-jonathan .user-info .avatar {
+  border-radius: 50%;
+  border: 2px solid hsl(224, 10%, 45%);
+  width: 100%;
+  height: auto;
+  grid-area: image;
+}
+.card-jonathan .user-info .name {
+  grid-area: name;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+.card-jonathan .user-info .verify {
+  grid-area: verify;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+
+.card-jeanette {
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(217, 19%, 35%);
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+}
+@media (min-width: 992px) {
+  .card-jeanette {
+    margin: 0;
+    grid-area: area3;
+  }
+}
+.card-jeanette .user-info {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  -moz-column-gap: 1.2rem;
+       column-gap: 1.2rem;
+  grid-template-areas: "image name" "image verify" "lead-text lead-text" "quote quote";
+}
+.card-jeanette .user-info .avatar {
+  border-radius: 50%;
+  border: 2px solid hsl(0, 0%, 100%);
+  width: 100%;
+  height: auto;
+  grid-area: image;
+}
+.card-jeanette .user-info .name {
+  grid-area: name;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+.card-jeanette .user-info .verify {
+  grid-area: verify;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+
+.card-patrick {
+  background-color: hsl(219, 29%, 14%);
+  color: hsl(214, 17%, 92%);
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+}
+@media (min-width: 992px) {
+  .card-patrick {
+    margin: 0;
+    grid-area: area4;
+  }
+}
+.card-patrick .user-info {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  -moz-column-gap: 1.2rem;
+       column-gap: 1.2rem;
+  grid-template-areas: "image name" "image verify" "lead-text lead-text" "quote quote";
+}
+.card-patrick .user-info .avatar {
+  border-radius: 50%;
+  border: 2px solid hsl(263, 55%, 52%);
+  width: 100%;
+  height: auto;
+  grid-area: image;
+}
+.card-patrick .user-info .name {
+  grid-area: name;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+.card-patrick .user-info .verify {
+  grid-area: verify;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+
+.card-kira {
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(217, 19%, 35%);
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 2rem 0;
+}
+@media (min-width: 992px) {
+  .card-kira {
+    margin: 0;
+    grid-area: area5;
+  }
+}
+.card-kira .user-info {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  -moz-column-gap: 1.2rem;
+       column-gap: 1.2rem;
+  grid-template-areas: "image name" "image verify" "lead-text lead-text" "quote quote";
+}
+.card-kira .user-info .avatar {
+  border-radius: 50%;
+  border: 2px solid hsl(0, 0%, 100%);
+  width: 100%;
+  height: auto;
+  grid-area: image;
+}
+.card-kira .user-info .name {
+  grid-area: name;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}
+.card-kira .user-info .verify {
+  grid-area: verify;
+  margin: 0;
+  padding: 0;
+  align-self: center;
+}/*# sourceMappingURL=style.css.map */
